@@ -116,9 +116,9 @@ main,header,footer{position:relative;z-index:1}
 .ventana-barra em{font-style:normal;font-size:.72rem;color:#bbb;font-weight:600;letter-spacing:.04em}
 .ventana-barra .ctrl{margin-left:auto;display:flex;gap:14px;color:#aaa;font-size:.8rem}
 .hero-ventanas{position:relative;perspective:1600px}
-.hero-ventanas .ventana.frente{position:relative;z-index:2;transform:rotateY(-11deg) rotateX(4deg);transform-origin:left center;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
-.hero-ventanas:hover .ventana.frente{transform:rotateY(-4deg) rotateX(2deg)}
-.hero-ventanas .ventana.atras{position:absolute;z-index:1;width:78%;right:-16%;top:-14%;transform:rotateY(-11deg) rotateX(4deg);opacity:.55;filter:saturate(.8) blur(.4px);box-shadow:0 40px 90px -20px rgba(0,0,0,.85)}
+.hero-ventanas .ventana.frente{position:relative;z-index:2;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.hero-ventanas:hover .ventana.frente{transform:translateY(-6px)}
+.hero-ventanas .ventana.atras{position:absolute;z-index:1;width:70%;right:-14%;top:-12%;opacity:.45;box-shadow:0 40px 90px -20px rgba(0,0,0,.85)}
 .flotante{
   position:absolute;z-index:3;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:12px;
   background:rgba(22,26,32,.92);border:1px solid var(--borde-fuerte);font-size:.78rem;font-weight:600;box-shadow:0 20px 40px -12px rgba(0,0,0,.6);
